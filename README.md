@@ -1,7 +1,7 @@
 # 3D Print Product Catalog
 
-**Author:** [Ishank Choudhary](https://ishankdev.github.io/) — Software Architect & AI Engineer  
-**Website:** https://ishankdev.github.io/  
+**Author:** [Ishank Choudhary](https://ishankdev.in/) — Software Architect & AI Engineer  
+**Website:** https://ishankdev.in/  
 **GitHub:** https://github.com/IshankDev/3d-print-product-catalog  
 **Skill folder:** https://github.com/IshankDev/3d-print-product-catalog/tree/main/.claude/skills/3d-print-product-catalog  
 
